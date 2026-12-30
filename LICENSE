@@ -1,0 +1,15 @@
+Hallownest Calculator (https://hallownestcalculator.com/)
+Copyright (c) 2026 Albert (betorzdev). All rights reserved.
+
+The code this site serves (its scripts, styles and pages) is proprietary. It is not licensed for
+copying, modification, redistribution or reuse, whole or in part, without the author's written
+permission.
+
+Versions of the code published before the source was closed (the former public repository,
+github.com/betorzdev/hallownest-calculator, up to its tag mit-final) were released under the MIT
+License and stay under it.
+
+Not covered, and under their own terms: the game's artwork, texts and names belong to Team Cherry
+(Hollow Knight, Hollow Knight: Silksong); data from hollowknight.wiki and the Spanish wiki,
+hollowknight.fandom.com/es (CC BY-SA 3.0); the fonts (SIL OFL 1.1, assets/fonts/OFL.txt); the QR code generator by Project Nayuki (MIT, notice kept in
+js/vendor/qrcodegen.js).

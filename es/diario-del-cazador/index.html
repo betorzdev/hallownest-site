@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es" data-view="journal">
+<head>
+<meta charset="utf-8">
+<base href="../../">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Diario del Cazador de Hollow Knight: lo que te falta · Calculadora de Hallownest</title>
+<meta name="description" content="Cada entrada del Diario del Cazador de Hollow Knight, con las derrotas que te quedan para descifrarla y lo que falta para la Marca de cazador, leído de tu partida.">
+<meta name="google-site-verification" content="gMOOsULKOT9I0m85tW4NHufweIQ18ptFx7TnwCWC4AM">
+<link rel="canonical" href="https://hallownestcalculator.com/es/diario-del-cazador/">
+<link rel="alternate" hreflang="en" href="https://hallownestcalculator.com/hunters-journal/">
+<link rel="alternate" hreflang="es" href="https://hallownestcalculator.com/es/diario-del-cazador/">
+<link rel="alternate" hreflang="x-default" href="https://hallownestcalculator.com/hunters-journal/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hallownest Calculator">
+<meta property="og:title" content="Diario del Cazador de Hollow Knight: lo que te falta · Calculadora de Hallownest">
+<meta property="og:description" content="Cada entrada del Diario del Cazador de Hollow Knight, con las derrotas que te quedan para descifrarla y lo que falta para la Marca de cazador, leído de tu partida.">
+<meta property="og:url" content="https://hallownestcalculator.com/es/diario-del-cazador/">
+<meta property="og:image" content="https://hallownestcalculator.com/assets/site/card-es.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="El Caballero descansando en un banco sobre el mapa de Hallownest, lleno de marcas, y el nombre de la web: Calculadora de Hallownest">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Hallownest Calculator","alternateName":"Calculadora de Hallownest","url":"https://hallownestcalculator.com/","image":"https://hallownestcalculator.com/assets/site/card-es.jpg","description":"Follow your real Hollow Knight game live: the 112% item by item, the game's map with what you're missing, and a charm calculator.","applicationCategory":"GameApplication","operatingSystem":"Any","inLanguage":["en","es"],"isAccessibleForFree":true,"about":{"@type":"VideoGame","name":"Hollow Knight"}}</script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Hallownest Calculator","alternateName":["Calculadora de Hallownest","Hollow Knight 112% tracker","Hollow Knight charm calculator"],"url":"https://hallownestcalculator.com/"}</script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"es","mainEntity":[{"@type":"Question","name":"¿Cuántas entradas pide la Marca de cazador?","acceptedAnswer":{"@type":"Answer","text":"146 completadas. Las otras 18 son opcionales."}},{"@type":"Question","name":"¿Cuándo aparece una entrada?","acceptedAnswer":{"@type":"Answer","text":"Con la primera derrota, no al ver al enemigo."}}]}</script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Calculadora de Hallownest","item":"https://hallownestcalculator.com/es/"},{"@type":"ListItem","position":2,"name":"Diario del Cazador","item":"https://hallownestcalculator.com/es/diario-del-cazador/"}]}</script>
+
+<script async src="https://footworn.betorzdev.workers.dev/footworn.js" data-site="hallownest"></script>
+<meta name="theme-color" content="#07090e">
+<link rel="icon" href="assets/site/icon-voidheart-48.png" sizes="48x48" type="image/png">
+<link rel="icon" href="assets/site/icon-voidheart-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="assets/site/apple-touch-icon.png">
+<script>try{(sessionStorage.getItem("hollow.cleared")||sessionStorage.getItem("hollow.entered"))&&document.documentElement.classList.add("is-landing")}catch{}</script>
+<link rel="stylesheet" href="css/tokens.css?v=e60c6b93">
+<link rel="stylesheet" href="css/app.css?v=dd0d9e78">
+</head>
+<body>
+<div class="page">
+<div class="shell">
+<header class="masthead" id="masthead"></header>
+<nav class="nav" id="nav" aria-label="Screens">
+<div class="nav-tabs">
+<a class="nav-tab nav-hj nav-home" id="nav-home" data-act="view" data-value="home" href="#view=home"><span class="nav-lbl">Your game</span><span class="nav-num"></span></a>
+<a class="nav-tab" data-act="view" data-value="map" href="#view=map">Map</a>
+<a class="nav-tab nav-hj nav-pg" id="nav-pg" data-act="view" data-value="progress" href="#view=progress"><span class="nav-lbl">Progress</span><span class="nav-num"></span></a>
+<a class="nav-tab nav-inv" data-act="view" data-value="inventory" href="#view=inventory">Inventory</a>
+<a class="nav-tab nav-hj" id="nav-hj" data-act="view" data-value="journal" href="#view=journal"><span class="nav-lbl">Journal</span><span class="nav-num"></span></a>
+<a class="nav-tab" data-act="view" data-value="godhome" href="#view=godhome">Godhome</a>
+<span class="nav-sep" aria-hidden="true"></span>
+<a class="nav-tab nav-tool" data-act="view" data-value="charms" href="#">Charms</a>
+<a class="nav-tab nav-tool" data-act="view" data-value="fight" href="#view=fight">Combat</a>
+</div>
+<div class="minihud" id="minihud" aria-hidden="true"></div>
+</nav>
+<main class="screens">
+<div id="banner"></div>
+<section class="gear home" id="home" aria-label="Your game" hidden></section>
+<section class="panel" id="panel" aria-label="Charms" hidden></section>
+<section class="gear" id="gear" aria-label="Inventory" hidden></section>
+<section class="gear fight" id="fight" aria-label="Combat" hidden></section>
+<section class="hj-sec" id="hj" aria-label="Journal" hidden></section>
+<section class="gear pg" id="pg" aria-label="Progress" hidden></section>
+<section class="saves" id="saves" aria-label="Saves" hidden></section>
+</main>
+<section class="about" id="about" lang="es" aria-labelledby="about-h">
+<h1 id="about-h">Diario del Cazador de Hollow Knight: lo que te falta</h1>
+<p>El Diario del Cazador no cuenta para el 112 %, pero tiene su propio logro. Aquí está entrada a entrada, de «no encontrado» a «completado», con las derrotas que te quedan para descifrar cada una, igual que las cuenta el juego.</p>
+<p>El total del juego no es 164: empieza en las 146 que pide la Marca de cazador y sube con cada entrada opcional que encuentras. Importa tu partida y el Diario se rellena solo.</p>
+<div class="about-faq">
+<h2>Preguntas frecuentes</h2>
+<h3>¿Cuántas entradas pide la Marca de cazador?</h3>
+<p>146 completadas. Las otras 18 son opcionales.</p>
+<h3>¿Cuándo aparece una entrada?</h3>
+<p>Con la primera derrota, no al ver al enemigo.</p>
+</div>
+<nav class="about-more" aria-label="Más en el sitio">
+<h2>Más en el sitio</h2>
+<ul>
+<li><a href="es/" data-page="">Inicio</a></li>
+<li><a href="es/analizador-de-partida/" data-page="home">Analizador de partida</a></li>
+<li><a href="es/checklist-112/" data-page="progress">Checklist del 112 %</a></li>
+<li><a href="es/logros/" data-page="progress:feats">Logros</a></li>
+<li><a href="es/calculadora-de-amuletos/" data-page="charms">Calculadora de amuletos</a></li>
+<li><a href="es/mapa/" data-page="map">Mapa</a></li>
+<li><a href="es/hogar-de-dioses/" data-page="godhome">Hogar de Dioses</a></li>
+<li><a href="es/calculadora-de-danio/" data-page="fight">Calculadora de daño</a></li>
+</ul>
+</nav>
+</section>
+<footer class="colophon" id="colophon"></footer>
+</div>
+</div>
+<div class="overcharm-fx" id="overcharm-fx" hidden aria-hidden="true"></div>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<script src="js/i18n.js?v=4986e56c" data-packs="pt-game:97b11b1c pt:40e978ed ru-game:a7691348 ru:98a07fb2"></script>
+
+<script src="js/data.js?v=00f38921"></script>
+
+<script src="js/enemies.js?v=8d4a190b"></script>
+
+<script src="js/journal.js?v=578f2f4b"></script>
+
+<script src="js/pantheons.js?v=8154670a"></script>
+
+<script src="js/hall.js?v=587acc73"></script>
+
+<script src="js/hunter.js?v=3f390cc1"></script>
+
+<script src="js/rooms.js?v=9ae53688"></script>
+
+<script src="js/collectibles.js?v=563ef928"></script>
+
+<script src="js/requires.js?v=54442bbb"></script>
+
+<script src="js/needs.js?v=70c98043"></script>
+
+<script src="js/map-types.js?v=740c672f"></script>
+
+<script src="js/map.js?v=1d578aa6"></script>
+
+<script src="js/map-fixes.js?v=9ce4bdd2"></script>
+
+<script src="js/where.js?v=e8610590"></script>
+
+<script src="js/room-pics.js?v=508a3145"></script>
+
+<script src="js/benches.js?v=fb2b0927"></script>
+
+<script src="js/scene-objects.js?v=637fe872"></script>
+
+<script src="js/walk.js?v=279ad5c1"></script>
+
+<script src="js/passes.js?v=0061dec0"></script>
+
+<script src="js/doors.js?v=b89f723b"></script>
+
+<script src="js/walks.js?v=70e183e6"></script>
+
+<script src="js/way-fixes.js?v=d85e6506"></script>
+
+<script src="js/paths.js?v=85d10a0a"></script>
+
+<script src="js/route.js?v=9c4b822b"></script>
+
+<script src="js/people.js?v=7a67589d"></script>
+
+<script src="js/hornet-moves.js?v=f752e306"></script>
+
+<script src="js/progress.js?v=3bb108b9"></script>
+
+<script src="js/completion.js?v=35993e6a"></script>
+
+<script src="js/achievements.js?v=3b792b22"></script>
+
+<script src="js/steam.js?v=49bcc9b9"></script>
+
+<script src="js/engine.js?v=03c3492c"></script>
+
+<script src="js/fight.js?v=397306bd"></script>
+
+<script src="js/codec.js?v=2a6ca87d"></script>
+
+<script src="js/changes.js?v=096bcc61"></script>
+
+<script src="js/saves.js?v=0ffae871"></script>
+
+<script src="js/savefile.js?v=d94d1fd1"></script>
+
+<script src="js/live.js?v=7c685263"></script>
+
+<script src="js/handoff.js?v=7b70971a"></script>
+
+<script src="js/app.js?v=958f925b"></script>
+
+<script src="js/app-charms.js?v=eaee6ebf"></script>
+
+<script src="js/app-game.js?v=1d0e5d75"></script>
+
+<script src="js/app-arena.js?v=70cec02b"></script>
+
+<script src="js/app-hall.js?v=75cb78f0"></script>
+
+<script src="js/app-pantheons.js?v=bfbb7f48"></script>
+
+<script src="js/app-journal.js?v=dc6cc4f9"></script>
+
+<script src="js/app-progress.js?v=a18c95f6"></script>
+
+<script src="js/app-map.js?v=c6704a4e"></script>
+
+<script src="js/app-ways.js?v=511b0836"></script>
+
+<script src="js/app-where.js?v=880499ab"></script>
+
+<script src="js/app-saves.js?v=6df40574"></script>
+
+<script src="js/app-home.js?v=cab8c7cd"></script>
+
+<script src="js/app-knight.js?v=25084a86"></script>
+
+<script src="js/app-sister.js?v=fad26c78"></script>
+
+<script src="js/app-handoff.js?v=1d118bb2"></script>
+
+<script src="js/app-boot.js?v=1713296d"></script>
+</body>
+</html>
